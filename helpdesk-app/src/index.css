@@ -1,0 +1,32 @@
+/* src/index.css */
+
+:root {
+  /* אנחנו נשארים עם הגדרות בסיסיות בלבד */
+  font-family: 'Segoe UI', 'Roboto', 'Heebo', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* מבטל את מצב ה-Dark Mode הכפוי של Vite */
+  color-scheme: light; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  direction: rtl; /* עברית מימין לשמאל */
+  background-color: #f8fafc; /* הרקע הבהיר שרצינו */
+  color: #1e293b;
+}
+
+/* ביטול הגדרות של Vite שמתנגשות עם כפתורי MUI */
+button {
+  font-family: inherit !important;
+  background-color: transparent; /* MUI יקבע את הצבע */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
